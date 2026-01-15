@@ -2,15 +2,18 @@
 My Linux learning notes
 # Linux Basics
 
-This repository contains my beginner-level Linux learning notes.
+# Linux Basics
 
-## Topics Covered
+Basic Linux commands that I am learning:
+
 - ls : list files and directories
 - cd : change directory
 - pwd : print current directory
 - mkdir : create directory
 - rm : remove file or directory
 - chmod : change file permissions
+- touch : create empty file
+- cat : view file content
 
 ## Purpose
 - Track my daily Linux learning
